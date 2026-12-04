@@ -713,7 +713,7 @@
     <div>
       <span class="kicker">✿ 很高兴与你相遇 ✿</span>
       <h1>你好，我是 <span class="nm" id="heroName">ATRI</span></h1>
-      <p id="heroTagline">这里放着我的造物、录下的实况，还有追过的番与读过的故事。</p>
+      <p id="heroTagline">这里放着我的造物、影像与追番簿，<br>还有读物、拾句和书鉴。</p>
     </div>
     <div class="bstats">
       <div class="s"><b id="statProj">0</b><span>个项目</span></div>
@@ -913,7 +913,7 @@
    ============================================================ */
 const profile = {
   name: "ATRI",
-  tagline: "这里放着我的造物、录下的实况，还有追过的番与读过的故事。",
+  tagline: "这里放着我的造物、影像与追番簿，<br>还有读物、拾句和书鉴。",
   socials: [
     { icon: "🐙", label: "GitHub",   url: "https://github.com/wuwanyu0828" },
     { icon: "▶",  label: "YouTube",  url: "https://www.youtube.com/@吴绾妤" },
@@ -2481,7 +2481,7 @@ function ytId(input){
 
 document.getElementById("navName").textContent = profile.name + " 的记忆匣";
 document.getElementById("heroName").textContent = profile.name;
-document.getElementById("heroTagline").textContent = profile.tagline;
+document.getElementById("heroTagline").innerHTML = profile.tagline;
 document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("statProj").textContent = projects.length;
 document.getElementById("statVid").textContent = videos.length;
